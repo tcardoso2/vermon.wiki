@@ -1,9 +1,10 @@
 # t-motion-detector
-A NodeJS Motion detector, initially aimed for Raspberry Pi
+A NodeJS Motion detector, initially aimed for Raspberry Pi  
 Author: Tiago Cardoso
 ***
-Code snippet:
-`    var n = new ent.BaseNotifier();
+Code snippet:  
+`    
+    var n = new ent.BaseNotifier();
     var e = new ent.Environment();
     var m = new ent.MotionDetector();
 
@@ -21,9 +22,10 @@ Code snippet:
     });
 
     e.AddChange(10);
+`  
+To be notified via Slack first update your hook URL file (I'm working on overriding this in a local.js file so that this does not have to be done on the config.js of the package itself (I know it is uglyish for now):  
 `
-To be notified via Slack first update your hook URL file (I'm working on overriding this in a local.js file so that this does not have to be done on the config.js of the package itself (I know it is uglyish for now):
-`profiles = {
+profiles = {
   default: {
 	slack: {
 	  hook: 'https://hooks.slack.com/services/<Your_Slack_URL_Should_Go_Here>'
@@ -33,7 +35,7 @@ To be notified via Slack first update your hook URL file (I'm working on overrid
 
 exports.profiles = profiles;
 exports.default = profiles.default;
-`
+`  
 ***
 * v 0.2.8: Implementing fallback from local.js to config.js (WIP)
 * v 0.2.7: Fixing a local test to use the config Slack hook key instead of hard-coded one
